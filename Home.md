@@ -43,6 +43,8 @@ T05M06(30*4T7X T-SL) +
 # 螺纹铣刀__
 
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/6b337855-6f6b-451d-8f9d-6bf2bd84da5a)
+# BT50 ER 刀柄
+![7370b91b3177057bd1f958888e148f1b](https://github.com/anglixi/CNCTOOL/assets/30021374/bf9a24b3-4553-42de-bff4-f106f463ae53)
 
 
 
