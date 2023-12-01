@@ -71,6 +71,8 @@ T05M06(30*4T7X T-SL) +
 ## 螺纹铣刀__
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/6b337855-6f6b-451d-8f9d-6bf2bd84da5a)
 ![8ce3e86c1f668ca772d12e65dd9f10c9](https://github.com/anglixi/CNCTOOL/assets/30021374/d395826a-3a67-4a55-ad4c-1f3d5efe7937)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/d5f95715-6e1c-48f0-8464-e4bc7611a5b2)
+
 ## 镗刀
 ![8b5d48b8561adf0b01ca7f01550be572](https://github.com/anglixi/CNCTOOL/assets/30021374/5dcec55e-1b2e-4cfb-b9b0-ace645d3be34)
 ![db2ceffe417b9dabb0f3d311e4a8791b](https://github.com/anglixi/CNCTOOL/assets/30021374/257ef870-d0bb-4e71-833e-050779a77dc5)
@@ -122,5 +124,16 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/60c1f0f6-782c-44cf-8481-673fb67882d4)
 
+# 车刀
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9cdc56af-41d1-446b-9c4b-e5d0abbea542)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/1a7f8868-e1c8-4a19-9191-aeadc029152b)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9cf8b91f-367a-4311-95c1-81f0b81b3569)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/0654fe45-2880-46d1-ae73-9b3237895f9a)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/3472122c-f156-4c67-a3b2-5e24e9aba69e)
+
+
 ## 主轴
+
+https://en.okada-china.com/download.html
+
 ![a4038109741228c47a2458f2faf74daf](https://github.com/anglixi/CNCTOOL/assets/30021374/b56a2ff3-5837-417c-bfd2-6907856eabf5)
