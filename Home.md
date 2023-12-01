@@ -1,7 +1,25 @@
-Welcome to the CNCTOOL wiki!### 
+# Welcome to the CNCTOOL wiki!
+# 切削加工速度表
+![5eb840842fc45605c7ac677d7c4861c0](https://github.com/anglixi/CNCTOOL/assets/30021374/0e9b6a3b-ac16-4a73-abed-9549c58fc650)
+![5ee2dcda5b65608c6c5d3c5b67fa207b](https://github.com/anglixi/CNCTOOL/assets/30021374/6ec1c1b1-afea-48dd-8ec6-eb511d0ef0d5)
+![04631d4211942e157b272ecfdf5b7131](https://github.com/anglixi/CNCTOOL/assets/30021374/58396180-d733-4e83-8b17-2b1feee2bdd8)
+![3d28ba1d0c6b6921ebe5b2474dbb8603](https://github.com/anglixi/CNCTOOL/assets/30021374/44b00c9b-0d20-48ec-a866-8024cef4c34f)
+![e6ee5de01754df84c0a09bb5211838fd](https://github.com/anglixi/CNCTOOL/assets/30021374/c002ceab-d0b1-4be5-98fd-f17edac0aa26)
+S=1000*80/(3.14*25) =1000 D25
+F=1000*0.4=400
+1000*80/(3.14*80)=320 D80
+320*0.4=128
+1000*80/(3.14*20)=1280 D20
+1280*0.4=512
+25477/11 2320 1000 D11
+1000*35=11100/42=265
+265*0.4=100
+11100/35=320
+320*0.4=126
+2/3
 
-# G1/8管螺纹国标GB/T7307-2001
-# 刀柄国标GB/T10944.1-2013 BT50-U型
+# 刀具
+
 G10L1P1R95.02(T1=D80*9*25.4*6N SU盘洗)S 600F350
 
 G10L10P2R213.37(T02=D25*60*130*2N SHC25X)扎S600F80粗S890F320F200精是1120F500
@@ -39,20 +57,39 @@ G10L1P17R90.01(T17=D3.8*15*70*2N SOLID铣刀)
 G10L1P28R133.72(T28=D15.4*R12*D38*100*D25 CC非标R铣刀)
 
 T05M06(30*4T7X T-SL) +
-# 刀具
+
 
 ## 丝攻
 ![8c7a7f48fda688cba6b6755ca4de1608](https://github.com/anglixi/CNCTOOL/assets/30021374/a69cc8ae-f0d1-4763-bb48-1e2531d5d193)
 ![42f4c2a03e77253a5a5c67c7a4f51635](https://github.com/anglixi/CNCTOOL/assets/30021374/6d474452-33c8-4f69-b0ea-457133b9df44)
+![04796ca9aa1c8bae672408bd7ea66c40](https://github.com/anglixi/CNCTOOL/assets/30021374/276d07c6-4c6e-41c9-b291-29c88b8dc268)
+# G1/8管螺纹国标GB/T7307-2001
+![8320c3db561d60472755f8eb8b682494](https://github.com/anglixi/CNCTOOL/assets/30021374/777d4ad3-836e-4890-aa29-28f3f813ed7c)
 
 ## 螺纹铣刀__
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/6b337855-6f6b-451d-8f9d-6bf2bd84da5a)
+![8ce3e86c1f668ca772d12e65dd9f10c9](https://github.com/anglixi/CNCTOOL/assets/30021374/d395826a-3a67-4a55-ad4c-1f3d5efe7937)
+## 镗刀
+![8b5d48b8561adf0b01ca7f01550be572](https://github.com/anglixi/CNCTOOL/assets/30021374/5dcec55e-1b2e-4cfb-b9b0-ace645d3be34)
+![db2ceffe417b9dabb0f3d311e4a8791b](https://github.com/anglixi/CNCTOOL/assets/30021374/257ef870-d0bb-4e71-833e-050779a77dc5)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/360c07e7-bd85-497d-8817-3e1381e8160a)
+
+# 刀柄国标GB/T10944.1-2013 BT50-U型
 # BT50 刀柄
 ## ER
 ![7370b91b3177057bd1f958888e148f1b](https://github.com/anglixi/CNCTOOL/assets/30021374/bf9a24b3-4553-42de-bff4-f106f463ae53)
-## C
+## C型
 ![28064ec96e9af91fbd7d0c0b97af5ebf](https://github.com/anglixi/CNCTOOL/assets/30021374/1b2e6282-7fd3-46b2-9cb1-7fefd0cb2c63)
 ![d4bb7c3eea9e8aa5a2632c0045944b01](https://github.com/anglixi/CNCTOOL/assets/30021374/dd5a1abd-1b19-4f70-b251-b362c8c39575)
+## 80盘铣刀刀柄BT50-FMB
+![06ae7b83041ab2860bbf1e3499a86bd1](https://github.com/anglixi/CNCTOOL/assets/30021374/48d7f2f3-4e9e-46a2-852c-56d3e4da4a23)
+
+## 镗刀刀柄BT50-LBK L110-350 D25-130
+![55205861a380c1e140a9487faf4ef0b3](https://github.com/anglixi/CNCTOOL/assets/30021374/d1c6773e-9698-4d77-b58e-3f0ee2dfd79d)
+## BT50-BSB90度直角镗刀刀柄
+![e26193937a773a67382fa21ede475aa4](https://github.com/anglixi/CNCTOOL/assets/30021374/0affe7bd-2335-40cf-8aea-f8ca0c8ac08a)
+## BT50-BST镗刀L100-400D120-204  
+
 ## 刀柄加长杆
 ![74c5bdefbbbd0a1f3cb9d7143a735372](https://github.com/anglixi/CNCTOOL/assets/30021374/5536ce6b-d80f-4160-b179-6127711a1b55)
 
