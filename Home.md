@@ -83,6 +83,7 @@ T05M06(30*4T7X T-SL) +
 ![d4bb7c3eea9e8aa5a2632c0045944b01](https://github.com/anglixi/CNCTOOL/assets/30021374/dd5a1abd-1b19-4f70-b251-b362c8c39575)
 ## 80盘铣刀刀柄BT50-FMB
 ![06ae7b83041ab2860bbf1e3499a86bd1](https://github.com/anglixi/CNCTOOL/assets/30021374/48d7f2f3-4e9e-46a2-852c-56d3e4da4a23)
+![4d9992375f2ece0f84b066eb4161ad89](https://github.com/anglixi/CNCTOOL/assets/30021374/50e72bef-42e7-4ff2-ac29-baaa1b5c7db8)
 
 ## 镗刀刀柄BT50-LBK L110-350 D25-130
 ![55205861a380c1e140a9487faf4ef0b3](https://github.com/anglixi/CNCTOOL/assets/30021374/d1c6773e-9698-4d77-b58e-3f0ee2dfd79d)
