@@ -127,6 +127,24 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 
 # 配合尺寸公差表（孔）
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9521c111-c06c-408f-992e-45952117c5be)
+# 一般规格 / 其他资料
+技术资料
+[金属材料代号对照表](https://data.mmc-carbide.com/5216/9518/4616/tec_metallic_materials_xref_zh.pdf)
+[模具用钢一览表](https://data.mmc-carbide.com/3016/9518/4616/tec_die_steels_zh.pdf)
+[表面粗糙度](https://data.mmc-carbide.com/5116/9518/4616/tec_surface_roughness_zh.pdf)
+[硬度对照表](https://data.mmc-carbide.com/6416/9518/4615/tec_hardness_comparison_zh.pdf)
+[配合尺寸公差表（孔）](https://data.mmc-carbide.com/4816/9518/4614/tec_fit_tolerance_hole_zh.pdf)
+[配合尺寸公差表（轴）](https://data.mmc-carbide.com/1316/9518/4614/tec_fit_tolerance_shafts_zh.pdf)
+[螺纹底孔直径](https://data.mmc-carbide.com/6216/9518/4614/tec_prepared_holes_zh.pdf)
+[内六角头螺栓孔尺寸](https://data.mmc-carbide.com/2116/9518/4613/tec_bolt_hole_size_zh.pdf)
+[锥度规格](https://data.mmc-carbide.com/1116/9518/4612/tec_taper_standard_zh.pdf)
+[国际单位制](https://data.mmc-carbide.com/6516/9518/4612/tec_international_system_zh.pdf)
+[刀具的磨损与各类损伤](https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_wear_damage)
+[切削刀具材料](https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_cutting_tool_materials)
+[材料系列](https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_other_data_technical)
+[刀具材料对照表](https://data.mmc-carbide.com/2216/9518/4611/tec_grades_comparison_zh.pdf)
+[刀片断屑槽对应表](https://data.mmc-carbide.com/7716/9518/4611/tec_insert_comparison_zh.pdf)
+[主要零件规格 型号](https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_spare_parts_identification)
 
 # 车刀
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9cdc56af-41d1-446b-9c4b-e5d0abbea542)
