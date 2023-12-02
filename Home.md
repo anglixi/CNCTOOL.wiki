@@ -127,6 +127,10 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 
 # 配合尺寸公差表（孔）
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9521c111-c06c-408f-992e-45952117c5be)
+# 内六角头螺栓孔尺寸
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9dda89d0-8a28-4678-8fe5-e53ebd14d2de)
+
+
 # 一般规格 / 其他资料
 技术资料
 [金属材料代号对照表](https://data.mmc-carbide.com/5216/9518/4616/tec_metallic_materials_xref_zh.pdf)
