@@ -122,7 +122,11 @@ T05M06(30*4T7X T-SL) +
 
 http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_reference.pdf
 
+
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/60c1f0f6-782c-44cf-8481-673fb67882d4)
+
+# 配合尺寸公差表（孔）
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9521c111-c06c-408f-992e-45952117c5be)
 
 # 车刀
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9cdc56af-41d1-446b-9c4b-e5d0abbea542)
