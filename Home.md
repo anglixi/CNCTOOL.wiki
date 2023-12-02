@@ -1,5 +1,10 @@
 # Welcome to the CNCTOOL wiki!
- 品牌 三菱，https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/bff4e829-1abe-4cb5-a143-bf71a6e56672)
+
+ 品牌 三菱，技术参数https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
+
+综合样本https://www.mmc-carbide.com/cn/download/catalog
+
 京瓷，东芝，肯纳，山特维克，山高，克洛伊，特固克，住友，yg，osg，不二越，yamaya,三丰，上工，成量，天工，青海量具，cbn,pcd刀具，u钻，刀柄，钨钢刀具，三面刃，铣刀盘，丝锥，钻头，合金条，白钢刀，非标定做，空压机 #专业生产厂家 #数控刀片 #丝锥钻头 #钨钢刀具 #加工中心加工
 # 切削加工速度表
 ![5eb840842fc45605c7ac677d7c4861c0](https://github.com/anglixi/CNCTOOL/assets/30021374/0e9b6a3b-ac16-4a73-abed-9549c58fc650)
