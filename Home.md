@@ -1,5 +1,6 @@
 # Welcome to the CNCTOOL wiki!
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/bff4e829-1abe-4cb5-a143-bf71a6e56672)
+![7cbf363c1f750be5f73f36b0f28776f](https://github.com/anglixi/CNCTOOL/assets/30021374/c1a7f967-a97a-4c48-a59f-faeabcee89f1)
 
  品牌 三菱，技术参数https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
 
