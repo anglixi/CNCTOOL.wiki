@@ -68,16 +68,7 @@ T05M06(30*4T7X T-SL) +
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/c623ea9f-5d9d-4f18-afb0-e2b62cb65621)
 
 ## 丝攻
-![8c7a7f48fda688cba6b6755ca4de1608](https://github.com/anglixi/CNCTOOL/assets/30021374/a69cc8ae-f0d1-4763-bb48-1e2531d5d193)
-![42f4c2a03e77253a5a5c67c7a4f51635](https://github.com/anglixi/CNCTOOL/assets/30021374/6d474452-33c8-4f69-b0ea-457133b9df44)
-![04796ca9aa1c8bae672408bd7ea66c40](https://github.com/anglixi/CNCTOOL/assets/30021374/276d07c6-4c6e-41c9-b291-29c88b8dc268)
-# G1/8管螺纹国标GB/T7307-2001
-![8320c3db561d60472755f8eb8b682494](https://github.com/anglixi/CNCTOOL/assets/30021374/777d4ad3-836e-4890-aa29-28f3f813ed7c)
-
-## 螺纹铣刀__
-![image](https://github.com/anglixi/CNCTOOL/assets/30021374/6b337855-6f6b-451d-8f9d-6bf2bd84da5a)
-![8ce3e86c1f668ca772d12e65dd9f10c9](https://github.com/anglixi/CNCTOOL/assets/30021374/d395826a-3a67-4a55-ad4c-1f3d5efe7937)
-![image](https://github.com/anglixi/CNCTOOL/assets/30021374/d5f95715-6e1c-48f0-8464-e4bc7611a5b2)
+https://github.com/anglixi/CNCTOOL/wiki/%E4%B8%9D%E6%94%BB
 
 ## 镗刀
 ![8b5d48b8561adf0b01ca7f01550be572](https://github.com/anglixi/CNCTOOL/assets/30021374/5dcec55e-1b2e-4cfb-b9b0-ace645d3be34)
