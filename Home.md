@@ -71,9 +71,7 @@ T05M06(30*4T7X T-SL) +
 https://github.com/anglixi/CNCTOOL/wiki/%E4%B8%9D%E6%94%BB
 
 ## 镗刀
-![8b5d48b8561adf0b01ca7f01550be572](https://github.com/anglixi/CNCTOOL/assets/30021374/5dcec55e-1b2e-4cfb-b9b0-ace645d3be34)
-![db2ceffe417b9dabb0f3d311e4a8791b](https://github.com/anglixi/CNCTOOL/assets/30021374/257ef870-d0bb-4e71-833e-050779a77dc5)
-![image](https://github.com/anglixi/CNCTOOL/assets/30021374/360c07e7-bd85-497d-8817-3e1381e8160a)
+(https://github.com/anglixi/CNCTOOL/wiki/%E9%95%97%E5%88%80)
 
 # 刀柄国标GB/T10944.1-2013 BT50-U型
 # BT50 刀柄
