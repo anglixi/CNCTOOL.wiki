@@ -186,7 +186,4 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 
 
 ## 主轴
-
-https://en.okada-china.com/download.html
-
-![a4038109741228c47a2458f2faf74daf](https://github.com/anglixi/CNCTOOL/assets/30021374/b56a2ff3-5837-417c-bfd2-6907856eabf5)
+https://github.com/anglixi/CNCTOOL/wiki/%E4%B8%BB%E8%BD%B4
