@@ -3,15 +3,25 @@
 ![7cbf363c1f750be5f73f36b0f28776f](https://github.com/anglixi/CNCTOOL/assets/30021374/c1a7f967-a97a-4c48-a59f-faeabcee89f1)
 
 #  品牌 
-### 三菱，技术参数https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
+### 三菱，
+
+技术参数https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
 
 综合样本https://www.mmc-carbide.com/cn/download/catalog
 
-### 京瓷，https://www.kyocera.com.cn/prdct/cuttingtool/sgs_catalog/
-### 株洲钻石 https://www.zccct.com/SampleDownload/index.aspx
+### 京瓷，
+
+https://www.kyocera.com.cn/prdct/cuttingtool/sgs_catalog/
+### 株洲钻石 
+
+https://www.zccct.com/SampleDownload/index.aspx
 好用刀库 http://dtl.zccct.com:8188/index
-### 山高seco https://www.secotools.com/article/84584
-###   住友电工株式会社 https://www.sumitool.com/cn/downloads/app/calc_milling.html
+### 山高seco 
+
+https://www.secotools.com/article/84584
+###   住友电工株式会社 
+
+https://www.sumitool.com/cn/downloads/app/calc_milling.html
 
 东芝，肯纳，山特维克，山高，克洛伊，特固克，住友，yg，osg，不二越，yamaya,三丰，上工，成量，天工，青海量具，cbn,pcd刀具，u钻，刀柄，钨钢刀具，三面刃，铣刀盘，丝锥，钻头，合金条，白钢刀，非标定做，空压机 #专业生产厂家 #数控刀片 #丝锥钻头 #钨钢刀具 #加工中心加工
 # 切削加工速度表
