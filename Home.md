@@ -7,6 +7,10 @@ https://github.com/anglixi/CNCTOOL/wiki/%E5%90%84%E5%A4%A7%E5%93%81%E7%89%8C
 
 东芝，肯纳，山特维克，山高，克洛伊，特固克，住友，yg，osg，不二越，yamaya,三丰，上工，成量，天工，青海量具，cbn,pcd刀具，u钻，刀柄，钨钢刀具，三面刃，铣刀盘，丝锥，钻头，合金条，白钢刀，非标定做，空压机 #专业生产厂家 #数控刀片 #丝锥钻头 #钨钢刀具 #加工中心加工
 # 切削加工速度表
+https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/296aa7d3-e99f-405c-999c-70d750a7c62d)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/f09f9b00-673f-4c04-ae19-32fd82174842)
+
 ![5eb840842fc45605c7ac677d7c4861c0](https://github.com/anglixi/CNCTOOL/assets/30021374/0e9b6a3b-ac16-4a73-abed-9549c58fc650)
 ![5ee2dcda5b65608c6c5d3c5b67fa207b](https://github.com/anglixi/CNCTOOL/assets/30021374/6ec1c1b1-afea-48dd-8ec6-eb511d0ef0d5)
 ![04631d4211942e157b272ecfdf5b7131](https://github.com/anglixi/CNCTOOL/assets/30021374/58396180-d733-4e83-8b17-2b1feee2bdd8)
