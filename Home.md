@@ -110,6 +110,8 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 [刀具材料对照表](https://data.mmc-carbide.com/2216/9518/4611/tec_grades_comparison_zh.pdf)
 [刀片断屑槽对应表](https://data.mmc-carbide.com/7716/9518/4611/tec_insert_comparison_zh.pdf)
 [主要零件规格 型号](https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_spare_parts_identification)
+# 铣削
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/d042fbf0-6e67-4eb2-9ad5-5a64d06d94ba)
 
 # 车刀
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9cdc56af-41d1-446b-9c4b-e5d0abbea542)
