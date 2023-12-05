@@ -14,6 +14,8 @@ https://github.com/anglixi/CNCTOOL/wiki/%E5%90%84%E5%A4%A7%E5%93%81%E7%89%8C
 ![e6ee5de01754df84c0a09bb5211838fd](https://github.com/anglixi/CNCTOOL/assets/30021374/c002ceab-d0b1-4be5-98fd-f17edac0aa26)
 ![40ef19bb7fbcf84d8720e387a8f50c6](https://github.com/anglixi/CNCTOOL/assets/30021374/d429a982-1ddb-48ed-af0f-25daae204605)
 
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/8048d6e8-184b-4b57-84c7-1a8129df16e2)
+
 
 S=1000*80/(3.14*25) =1000 D25
 F=1000*0.4=400
