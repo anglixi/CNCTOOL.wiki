@@ -10,6 +10,8 @@ https://github.com/anglixi/CNCTOOL/wiki/%E5%90%84%E5%A4%A7%E5%93%81%E7%89%8C
 https://data.mmc-carbide.com/5217/0065/3618/ddc98b07fe1d2b7e2bd852c45cae7a24.pdf
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/296aa7d3-e99f-405c-999c-70d750a7c62d)
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/f09f9b00-673f-4c04-ae19-32fd82174842)
+![image](https://github.com/anglixi/CNCTOOL/assets/30021374/7abaa6e8-98a8-4aa9-a606-8b902265efee)
+
 
 ![5eb840842fc45605c7ac677d7c4861c0](https://github.com/anglixi/CNCTOOL/assets/30021374/0e9b6a3b-ac16-4a73-abed-9549c58fc650)
 ![5ee2dcda5b65608c6c5d3c5b67fa207b](https://github.com/anglixi/CNCTOOL/assets/30021374/6ec1c1b1-afea-48dd-8ec6-eb511d0ef0d5)
