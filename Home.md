@@ -95,6 +95,35 @@ http://www.mitsubishicarbide.net/contents/mmsc/zh/manual/material_cross_referenc
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/60c1f0f6-782c-44cf-8481-673fb67882d4)
 
 # 配合尺寸公差表（孔）
+<main role="main" class="col-main">
+        
+
+    
+      <section id="tec_other_data_technical">
+        <h2>技术资料</h2>
+        <div class="btn-wrapper">
+                      <a href="https://data.mmc-carbide.com/5216/9518/4616/tec_metallic_materials_xref_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>金属材料代号对照表</a>
+                              <a href="https://data.mmc-carbide.com/3016/9518/4616/tec_die_steels_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>模具用钢一览表</a>
+                              <a href="https://data.mmc-carbide.com/5116/9518/4616/tec_surface_roughness_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>表面粗糙度</a>
+                              <a href="https://data.mmc-carbide.com/6416/9518/4615/tec_hardness_comparison_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>硬度对照表</a>
+                              <a href="https://data.mmc-carbide.com/4816/9518/4614/tec_fit_tolerance_hole_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>配合尺寸公差表（孔）</a>
+                              <a href="https://data.mmc-carbide.com/1316/9518/4614/tec_fit_tolerance_shafts_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>配合尺寸公差表（轴）</a>
+                              <a href="https://data.mmc-carbide.com/6216/9518/4614/tec_prepared_holes_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>螺纹底孔直径</a>
+                              <a href="https://data.mmc-carbide.com/2116/9518/4613/tec_bolt_hole_size_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>内六角头螺栓孔尺寸</a>
+                              <a href="https://data.mmc-carbide.com/1116/9518/4612/tec_taper_standard_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>锥度规格</a>
+                              <a href="https://data.mmc-carbide.com/6516/9518/4612/tec_international_system_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>国际单位制</a>
+                              <a href="https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_wear_damage" class="btn btn-default">刀具的磨损与各类损伤</a>
+                              <a href="https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_cutting_tool_materials" class="btn btn-default">切削刀具材料</a>
+                              <a href="https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_other_data_technical" class="btn btn-default">材料系列</a>
+                              <a href="https://data.mmc-carbide.com/2216/9518/4611/tec_grades_comparison_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>刀具材料对照表</a>
+                              <a href="https://data.mmc-carbide.com/7716/9518/4611/tec_insert_comparison_zh.pdf" class="btn btn-arrow" target="_blank"><i class="icon-pdf"></i>刀片断屑槽对应表</a>
+                              <a href="https://www.mmc-carbide.com/cn/technical_information/tec_other_data/tec_other_data_top/tec_other_data_technical/tec_spare_parts_identification" class="btn btn-default">主要零件规格 型号</a>
+                  </div>
+  </section>
+    
+
+        
+      </main>
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9521c111-c06c-408f-992e-45952117c5be)
 # 内六角头螺栓孔尺寸
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9dda89d0-8a28-4678-8fe5-e53ebd14d2de)
