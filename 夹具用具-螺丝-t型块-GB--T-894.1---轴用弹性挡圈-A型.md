@@ -7,6 +7,7 @@
 <img width="780" height="224" alt="image" src="https://github.com/user-attachments/assets/d49ac55f-8254-49d2-b254-e1dc48157681" />
 
 <img width="1901" height="639" alt="image" src="https://github.com/user-attachments/assets/b1c74201-18a9-4855-b438-8042c8e2fc50" />
-[GB/T 894.1 轴用弹性挡圈 A型](https://www.164580.com/m/biaozhun/detail.php?id=831)
+[轴用弹性挡圈A型](https://www.164580.com/m/biaozhun/detail.php?id=831)
+https://www.164580.com/m/biaozhun/detail.php?id=831
 
 ![image](https://github.com/anglixi/CNCTOOL/assets/30021374/9082b285-bd52-4cbf-91c5-d1a8ed037c85)
